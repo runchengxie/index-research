@@ -28,7 +28,7 @@ jobs:
       - name: Test Python research scripts
         run: >-
           PYTHONPATH=. uv run --with pytest --with pandas --with pyarrow --with numpy
-          --with duckdb --with tushare pytest -q tests
+          --with duckdb --with six --with tushare pytest -q tests
       - name: Check Python syntax
         run: >-
           python -m py_compile analyze.py fetch_linked_indices.py pair_and_rank.py

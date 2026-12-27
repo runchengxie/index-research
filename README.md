@@ -33,7 +33,7 @@
 
 ## 数据资产
 
-微盘股公开快照位于 `outputs/microcap/`，包括年度收益、累计净值、滚动 CAGR、滚动最大回撤和来源说明。当前页面还提供 `reconstructed_daily_nav.csv` 和 `reconstructed_underwater_periods.csv`，它们来自本地 Tushare 日线数据的规则重建，覆盖 2015 年以来的连续净值和水下区间。
+微盘股公开快照位于 `outputs/microcap/`，包括年度收益、累计净值、滚动 CAGR、滚动最大回撤和来源说明。当前页面还提供 `reconstructed_daily_nav.csv` 和 `reconstructed_underwater_periods.csv`，它们来自本地日线数据的规则重建，覆盖 2015 年以来的连续净值和水下区间。
 
 运行 `uv run --project ~/code/market-data-platform --extra duckdb python build_microcap_reconstruction.py` 可以按默认本地数据路径重新生成这组文件。重建结果只用于研究，不等同于 Wind 8841431.WI 官方指数，当前也没有模拟交易成本、涨跌停成交限制和资金容量。
 
